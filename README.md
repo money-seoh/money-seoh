@@ -31,6 +31,7 @@
 
 ## 🤖 Firmware Updates Installed
  - Github Foundation Certified (GH-900) ![](https://img.shields.io/badge/Certified-green)
+ - Github Administration Certified (GH-100) ![](https://img.shields.io/badge/Certified-green)
  - Github Actions Certified (GH-200) ![](https://img.shields.io/badge/Certified-green)
  - Github Copilot Certified (GH-300) ![](https://img.shields.io/badge/Certified-green)
  - Microsoft Certified Azure Fundamentals (AZ-900) ![](https://img.shields.io/badge/Certified-green)
